@@ -843,6 +843,20 @@ JS通过对象字面量创建单例。
         return obj;
     }();
 
-# JSON
+# 运算符
 
-全称 JavaScript Object Notation。
+## 扩展运算符
+
+用 `...` 表示。用于数组结构和解构（快速取得数组中的元素或对象中的属性）。
+
+    var foo = function(a, b, c) {
+        alert(a);
+        alert(b);
+        alert(c);
+    }
+    var nums = [1, 2, 3];
+    foo(...nums);  // 输出 1 2 3
+
+    //解构
+    var str = 'hello';
+    var arr = [...str];  //变成数组 ['h', 'e', 'l', 'l', 'o']
