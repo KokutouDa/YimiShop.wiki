@@ -849,14 +849,31 @@ JS通过对象字面量创建单例。
 
 用 `...` 表示。用于数组结构和解构（快速取得数组中的元素或对象中的属性）。
 
-    var foo = function(a, b, c) {
-        alert(a);
-        alert(b);
-        alert(c);
-    }
-    var nums = [1, 2, 3];
-    foo(...nums);  // 输出 1 2 3
+### 函数中
 
-    //解构
+    //可以代替 `Function.propotype.apply`。
+    function myFunction(a, b, c) { }
+    var args = [1, 2, 3];
+    //myFunction.apply(null, args);
+    myFunction(...args);  //可多次使用扩展操作符
+
+    //数组在对象中展开
+    var dateFields = [1970, 1, 1];       //array
+    var date = new Date(...dateFields);  //new 对象不可以传入数组，可以通过在对象中解构数组的方法
+
+### 数组中
+    
+    //字符串转数组
     var str = 'hello';
     var arr = [...str];  //变成数组 ['h', 'e', 'l', 'l', 'o']
+
+    //合并数组
+    var arr1 = [1, 2, 3];
+    var arr2 = [4, 5, 6];
+    arr1 = [...arr1, ...arr2];
+
+### 对象中
+
+    var obj1 = { foo: "bar", x: 2 };
+    var obj2 = { foo: "baz", y: 3};
+    var mergeObj = { ...obj1, ...obj2}; // {foo: "baz", x: 2, y: 3} 
