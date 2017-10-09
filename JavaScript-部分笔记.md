@@ -229,6 +229,10 @@ if语句、for循环语句中定义的变量会添加到下一个执行坏境中
         name : "zjd",
         age : 23
     }
+    //以数组形式输出属性值
+    alert(person['name']); // OUTPUT zed
+    //创建新属性
+    person['sex'] = "male";
 
 
 ### 数组类型
