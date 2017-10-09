@@ -884,3 +884,7 @@ JS通过对象字面量创建单例。
 
 
 微信小程序中 setData() 修改值，传入的只能是对象。
+
+    this.setData({
+        varName: value  //冒号左边为data里的变量名，右边为传入的值
+    })
