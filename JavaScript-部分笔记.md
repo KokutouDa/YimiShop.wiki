@@ -881,3 +881,6 @@ JS通过对象字面量创建单例。
     var obj1 = { foo: "bar", x: 2 };
     var obj2 = { foo: "baz", y: 3};
     var mergeObj = { ...obj1, ...obj2}; // {foo: "baz", x: 2, y: 3} 
+
+
+微信小程序中 setData() 修改值，传入的只能是对象。
