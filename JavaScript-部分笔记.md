@@ -1,3 +1,38 @@
+参考：[es6tutorial](https://github.com/ruanyf/es6tutorial)
+
+# 类
+es6增加的特性。
+
+定义和使用类：
+
+    class Person {
+        //“#”定义私有属性（非官方）
+        #y;
+        //实例属性
+        insAttr = 4;
+        //静态属性
+        static staAttr = 4;
+
+        //构造方法
+        constructor(x, y) {
+            //使用this定义属性
+            this.x = x;
+            #y = y;
+        }
+        
+        //定义方法
+        defineFunc() { }
+        //定义私有方法
+        _privateFunc() { }
+        //静态方法
+        staticFunc() { }
+
+        //获取并设置私有属性的值
+        get y() { return #y }
+        set y (value) { #y = +value }
+    }
+    var person = new Person();
+
 ### 标示符
 包括变量 属性 函数 函数参数的名字。
 - 第一个字符必须是字母或下划线或美元符号。
