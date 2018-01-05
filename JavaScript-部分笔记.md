@@ -35,8 +35,12 @@ es6增加的特性。
 
 # 导入Model
     
-    //在编译时加载类
+    //导入类，在编译时加载类
     import { ClsName } from 'fileName.js'
+
+    //fileName.js, 导出类
+    class ClsName { ... }
+    export { ClsName }
 
 ### 标示符
 包括变量 属性 函数 函数参数的名字。
