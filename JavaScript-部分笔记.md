@@ -33,6 +33,11 @@ es6增加的特性。
     }
     var person = new Person();
 
+# 导入Model
+    
+    //在编译时加载类
+    import { ClsName } from 'fileName.js'
+
 ### 标示符
 包括变量 属性 函数 函数参数的名字。
 - 第一个字符必须是字母或下划线或美元符号。
